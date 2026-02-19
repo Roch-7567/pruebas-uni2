@@ -1,0 +1,6 @@
+def es_positivo(numero):
+    return numero > 0
+
+def doble_num(numero):
+    return numero * 2
+
